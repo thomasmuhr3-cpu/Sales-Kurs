@@ -1,0 +1,1115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CLOSE AI — Turn Leads Into Cash. 100% Free.</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,300;0,400;0,500;0,600;0,700;0,900;1,700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#04060f;--s1:#090d1c;--s2:#0f1428;--cyan:#00e5ff;--cyan2:#0099ff;--orange:#ff4d1c;--green:#00e87a;--gold:#ffbe00;--red:#ff3a5c;--purple:#a259ff;--text:#bdd0ee;--muted:#3d5a82;--border:rgba(0,229,255,0.07);--r2:18px}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Barlow',sans-serif;overflow-x:hidden;line-height:1.6}
+::selection{background:rgba(0,229,255,.2);color:#fff}a{color:var(--cyan);text-decoration:none}
+button{font-family:'Barlow',sans-serif;cursor:pointer;border:none;outline:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+.wrap-narrow{max-width:760px;margin:0 auto;padding:0 28px}
+.fade-up{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease}
+.fade-up.visible{opacity:1;transform:translateY(0)}
+body::before{content:'';position:fixed;inset:0;z-index:0;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");opacity:.4;pointer-events:none}
+
+/* NAV */
+header{position:fixed;top:0;left:0;right:0;z-index:200;padding:14px 0;background:rgba(4,6,15,.95);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);transition:border-color .3s}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{font-family:'Bebas Neue',sans-serif;font-size:1.6rem;letter-spacing:4px;background:linear-gradient(90deg,var(--cyan),var(--cyan2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;flex-shrink:0}
+.logo span{-webkit-text-fill-color:var(--orange)}
+.nav-links{display:flex;align-items:center;gap:28px;list-style:none}
+.nav-links a{font-size:.85rem;font-weight:500;color:var(--muted);transition:color .2s}
+.nav-links a:hover{color:var(--text)}
+.btn-nav{padding:10px 22px;border-radius:8px;font-size:.85rem;font-weight:700;background:linear-gradient(135deg,var(--green),#00c060);color:#000;transition:all .2s;flex-shrink:0}
+.btn-nav:hover{transform:translateY(-1px);box-shadow:0 8px 24px rgba(0,232,122,.3)}
+.nav-mob-btn{display:none;background:none;border:1px solid var(--border);border-radius:8px;padding:8px 12px;color:var(--text);font-size:1.1rem}
+.mob-menu{display:none;position:fixed;top:60px;left:0;right:0;background:rgba(4,6,15,.99);border-bottom:1px solid var(--border);padding:20px 28px;flex-direction:column;gap:14px;z-index:199}
+.mob-menu.open{display:flex}
+.mob-menu a{font-size:.95rem;font-weight:600;color:var(--text);padding:8px 0;border-bottom:1px solid var(--border)}
+
+/* HERO */
+.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:140px 28px 80px;position:relative;overflow:hidden}
+.hero-glow{position:absolute;top:5%;left:50%;transform:translateX(-50%);width:900px;height:600px;background:radial-gradient(ellipse,rgba(0,229,255,.06) 0%,transparent 65%);pointer-events:none}
+.hero-glow2{position:absolute;bottom:-50px;right:5%;width:500px;height:400px;background:radial-gradient(ellipse,rgba(0,232,122,.05) 0%,transparent 65%);pointer-events:none}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(0,232,122,.12);border:1px solid rgba(0,232,122,.3);border-radius:30px;padding:7px 20px;font-size:.78rem;font-weight:700;color:var(--green);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:28px;animation:badgePop .6s cubic-bezier(.34,1.56,.64,1) .2s both}
+@keyframes badgePop{from{opacity:0;transform:scale(.85)}to{opacity:1;transform:scale(1)}}
+.hero-badge .dot{width:6px;height:6px;border-radius:50%;background:var(--green);animation:blink 1.5s ease infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
+.hero-h1{font-family:'Bebas Neue',sans-serif;font-size:clamp(2.8rem,8.5vw,7rem);letter-spacing:3px;line-height:.95;color:#fff;margin-bottom:20px;animation:heroIn .8s cubic-bezier(.2,.8,.2,1) .3s both}
+@keyframes heroIn{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+.hero-h1 .hl{color:var(--cyan)}.hero-h1 .hl-o{color:var(--orange)}
+.hero-sub{font-size:clamp(.95rem,2vw,1.2rem);color:var(--muted);max-width:620px;margin:0 auto 16px;line-height:1.7;animation:heroIn .8s cubic-bezier(.2,.8,.2,1) .45s both}
+.hero-sub strong{color:#fff}
+.hero-free-pill{background:rgba(0,232,122,.07);border:1px solid rgba(0,232,122,.2);border-radius:12px;padding:12px 20px;display:inline-block;font-size:.85rem;color:var(--green);font-weight:600;margin-bottom:36px;animation:heroIn .8s cubic-bezier(.2,.8,.2,1) .55s both}
+.hero-cta-row{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-bottom:36px;animation:heroIn .8s cubic-bezier(.2,.8,.2,1) .65s both}
+.btn-primary{padding:17px 36px;border-radius:10px;font-size:1rem;font-weight:800;letter-spacing:.5px;background:linear-gradient(135deg,var(--green),#00c060);color:#000;transition:all .25s;position:relative;overflow:hidden;border:none}
+.btn-primary::after{content:'';position:absolute;top:0;left:-100%;width:100%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.15),transparent);transition:left .4s}
+.btn-primary:hover::after{left:100%}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 40px rgba(0,232,122,.35)}
+.btn-ghost{padding:17px 32px;border-radius:10px;font-size:1rem;font-weight:700;background:rgba(255,255,255,.04);border:1px solid var(--border);color:var(--text);transition:all .2s}
+.btn-ghost:hover{background:rgba(255,255,255,.07);border-color:rgba(0,229,255,.2)}
+.hero-metrics{display:flex;justify-content:center;border:1px solid var(--border);border-radius:16px;overflow:hidden;animation:heroIn .8s cubic-bezier(.2,.8,.2,1) .8s both;flex-wrap:wrap}
+.hm-item{padding:16px 28px;text-align:center;border-right:1px solid var(--border);flex:1;min-width:120px}
+.hm-item:last-child{border-right:none}
+.hm-num{font-family:'Bebas Neue',sans-serif;font-size:2rem;letter-spacing:2px}
+.hm-lbl{font-size:.72rem;color:var(--muted);text-transform:uppercase;letter-spacing:1px}
+
+/* MARQUEE */
+.marquee-wrap{border-top:1px solid var(--border);border-bottom:1px solid var(--border);background:var(--s1);padding:13px 0;overflow:hidden}
+.marquee-inner{display:flex;gap:56px;width:max-content;animation:marquee 28s linear infinite}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.marquee-item{display:flex;align-items:center;gap:8px;white-space:nowrap;font-size:.75rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--muted)}
+.marquee-item .dot{color:var(--green)}
+
+/* SECTIONS */
+.section-eyebrow{font-family:'JetBrains Mono',monospace;font-size:.68rem;font-weight:600;letter-spacing:3px;text-transform:uppercase;margin-bottom:14px;display:block;text-align:center}
+.ey-red{color:var(--red)}.ey-cyan{color:var(--cyan)}.ey-green{color:var(--green)}.ey-purple{color:var(--purple)}
+.section-h2{font-family:'Bebas Neue',sans-serif;font-size:clamp(2.2rem,5.5vw,4rem);letter-spacing:3px;line-height:1;color:#fff;margin-bottom:16px}
+.section-sub{font-size:.95rem;color:var(--muted);max-width:560px;line-height:1.75;margin-bottom:48px}
+
+/* PAIN */
+.pain-section{padding:96px 0;position:relative}
+.pain-section::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 50% 50% at 90% 50%,rgba(255,58,92,.03),transparent);pointer-events:none}
+.pain-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:32px}
+.pain-card{background:var(--s1);border:1px solid var(--border);border-radius:var(--r2);padding:24px 22px;display:flex;gap:14px;align-items:flex-start;transition:border-color .2s}
+.pain-card:hover{border-color:rgba(255,58,92,.2)}
+.pc-icon{width:42px;height:42px;border-radius:10px;flex-shrink:0;background:rgba(255,58,92,.08);border:1px solid rgba(255,58,92,.15);display:flex;align-items:center;justify-content:center;font-size:1.2rem}
+.pc-title{font-size:.93rem;font-weight:700;color:#fff;margin-bottom:5px}
+.pc-body{font-size:.82rem;color:var(--muted);line-height:1.6}
+.truth-box{background:linear-gradient(135deg,rgba(255,58,92,.06),rgba(255,77,28,.03));border:1px solid rgba(255,58,92,.2);border-radius:16px;padding:24px 28px}
+
+/* FEATURES */
+.features-section{padding:96px 0;background:var(--s1);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.features-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:44px}
+.feat-card{background:var(--bg);border:1px solid var(--border);border-radius:var(--r2);padding:26px 22px;transition:all .25s}
+.feat-card:hover{border-color:rgba(0,229,255,.18);transform:translateY(-3px);box-shadow:0 16px 32px rgba(0,0,0,.25)}
+.feat-card.hot{background:linear-gradient(160deg,rgba(0,229,255,.05),rgba(0,144,255,.02));border-color:rgba(0,229,255,.18)}
+.fc-icon{font-size:1.9rem;margin-bottom:12px}
+.fc-title{font-weight:700;font-size:.95rem;color:#fff;margin-bottom:7px}
+.fc-body{font-size:.82rem;color:var(--muted);line-height:1.65}
+.fc-result{display:inline-block;margin-top:10px;padding:3px 10px;border-radius:6px;font-size:.68rem;font-weight:700;letter-spacing:.5px;text-transform:uppercase;background:rgba(0,232,122,.1);color:var(--green);border:1px solid rgba(0,232,122,.15)}
+
+/* FREE BOX */
+.free-section{padding:96px 0}
+.free-box{background:linear-gradient(160deg,rgba(0,232,122,.07),rgba(0,229,255,.03));border:1px solid rgba(0,232,122,.25);border-radius:24px;padding:52px;position:relative;overflow:hidden;text-align:center}
+.free-box::before{content:'100% FREE';position:absolute;top:16px;right:24px;font-family:'Bebas Neue',sans-serif;font-size:4rem;letter-spacing:6px;color:rgba(0,232,122,.04);pointer-events:none;user-select:none}
+.free-grid{display:flex;flex-direction:column;gap:10px;margin:28px 0;text-align:left}
+.free-row{display:flex;align-items:center;gap:18px;background:var(--s1);border:1px solid var(--border);border-radius:14px;padding:16px 20px;transition:border-color .2s}
+.free-row:hover{border-color:rgba(0,232,122,.2)}
+.fr-icon{font-size:1.7rem;flex-shrink:0}
+.fr-name{font-weight:700;color:#fff;font-size:.9rem;margin-bottom:2px}
+.fr-desc{font-size:.79rem;color:var(--muted)}
+.fr-badge{text-align:right;flex-shrink:0;font-family:'Bebas Neue',sans-serif;font-size:1.4rem;color:var(--green);letter-spacing:1px}
+
+/* STRATEGY VAULT */
+.strategy-section{padding:96px 0;background:var(--s1);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.strategy-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:44px;border-bottom:1px solid var(--border)}
+.s-tab{padding:11px 20px;border-radius:10px 10px 0 0;font-size:.82rem;font-weight:700;color:var(--muted);cursor:pointer;transition:all .2s;border:1px solid transparent;border-bottom:none;margin-bottom:-1px;letter-spacing:.3px}
+.s-tab:hover{color:var(--text)}
+.s-tab.active{background:var(--bg);border-color:var(--border);color:#fff}
+.s-panel{display:none;background:var(--bg);border:1px solid var(--border);border-radius:0 0 18px 18px;padding:36px;border-top:none}
+.s-panel.active{display:block}
+.panel-h{font-family:'Bebas Neue',sans-serif;font-size:1.8rem;letter-spacing:3px;color:#fff;margin-bottom:6px}
+.panel-sub{font-size:.85rem;color:var(--muted);margin-bottom:28px;line-height:1.6}
+.dm-script{background:var(--s2);border:1px solid var(--border);border-radius:14px;padding:22px;margin-bottom:14px}
+.dm-label{display:flex;align-items:center;gap:10px;margin-bottom:14px;flex-wrap:wrap}
+.dm-badge{font-size:.65rem;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:4px 10px;border-radius:6px}
+.dm-b1{background:rgba(0,229,255,.1);color:var(--cyan);border:1px solid rgba(0,229,255,.2)}
+.dm-b2{background:rgba(0,232,122,.1);color:var(--green);border:1px solid rgba(0,232,122,.2)}
+.dm-b3{background:rgba(255,190,0,.1);color:var(--gold);border:1px solid rgba(255,190,0,.2)}
+.dm-platform{font-size:.72rem;color:var(--muted);flex:1}
+.dm-text{font-size:.85rem;line-height:1.8;color:var(--text);white-space:pre-wrap}
+.dm-note{font-size:.75rem;color:var(--muted);margin-top:10px;border-top:1px solid var(--border);padding-top:10px;font-style:italic}
+.copy-btn{padding:5px 12px;border-radius:6px;font-size:.7rem;font-weight:700;background:rgba(0,229,255,.08);border:1px solid rgba(0,229,255,.2);color:var(--cyan);cursor:pointer;transition:all .2s;letter-spacing:.5px;text-transform:uppercase;flex-shrink:0}
+.copy-btn:hover{background:rgba(0,229,255,.16)}
+.content-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.content-card{background:var(--s2);border:1px solid var(--border);border-radius:14px;padding:20px}
+.content-hook{font-weight:700;color:#fff;font-size:.92rem;margin-bottom:8px;line-height:1.4}
+.content-why{font-size:.78rem;color:var(--muted);line-height:1.6;margin-bottom:8px}
+.content-format{font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--cyan)}
+.lm-box{background:linear-gradient(135deg,rgba(0,229,255,.06),rgba(0,144,255,.03));border:1px solid rgba(0,229,255,.2);border-radius:16px;padding:28px}
+.lm-title{font-family:'Bebas Neue',sans-serif;font-size:1.6rem;letter-spacing:3px;color:var(--cyan);margin-bottom:8px}
+.lm-steps{display:flex;flex-direction:column;gap:12px;margin-top:16px}
+.lm-step{display:flex;gap:14px;align-items:flex-start}
+.lm-num{width:28px;height:28px;border-radius:50%;background:rgba(0,229,255,.15);border:1px solid rgba(0,229,255,.25);display:flex;align-items:center;justify-content:center;font-family:'Bebas Neue',sans-serif;font-size:1rem;color:var(--cyan);flex-shrink:0}
+.lm-text{font-size:.85rem;color:var(--text);line-height:1.6;padding-top:3px}
+.funnel-steps{display:flex;flex-direction:column}
+.funnel-step{display:flex;position:relative}
+.funnel-step::after{content:'';position:absolute;left:20px;top:52px;bottom:-20px;width:2px;background:var(--border)}
+.funnel-step:last-child::after{display:none}
+.funnel-num{width:42px;height:42px;border-radius:50%;background:var(--s2);border:2px solid var(--border);display:flex;align-items:center;justify-content:center;font-family:'Bebas Neue',sans-serif;font-size:1.2rem;color:var(--cyan);flex-shrink:0;z-index:1;margin-right:20px;margin-bottom:28px}
+.funnel-content{padding-top:6px;flex:1}
+.funnel-title{font-weight:700;color:#fff;font-size:.95rem;margin-bottom:4px}
+.funnel-body{font-size:.83rem;color:var(--muted);line-height:1.65}
+.funnel-tag{display:inline-block;margin-top:6px;font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;padding:2px 8px;border-radius:4px}
+.call-script{display:flex;flex-direction:column;gap:12px}
+.cs-block{background:var(--s2);border:1px solid var(--border);border-radius:12px;padding:18px 20px}
+.cs-phase{font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:2px;margin-bottom:8px}
+.cs-line{font-size:.87rem;color:var(--text);line-height:1.7;font-style:italic}
+.cs-note{font-size:.75rem;color:var(--muted);margin-top:8px;border-top:1px solid var(--border);padding-top:8px}
+.plan-days{display:flex;flex-direction:column;gap:10px}
+.plan-day{background:var(--s2);border:1px solid var(--border);border-radius:14px;padding:18px 20px;display:flex;gap:16px;align-items:flex-start}
+.plan-day.hl-g{border-color:rgba(0,232,122,.2);background:rgba(0,232,122,.03)}
+.plan-day.hl-y{border-color:rgba(255,190,0,.2);background:rgba(255,190,0,.03)}
+.pd-day{font-family:'Bebas Neue',sans-serif;font-size:1.4rem;letter-spacing:2px;flex-shrink:0;width:36px;line-height:1}
+.pd-body{flex:1}
+.pd-title{font-weight:700;color:#fff;font-size:.9rem;margin-bottom:4px}
+.pd-tasks{font-size:.8rem;color:var(--muted);line-height:1.7}
+.pd-target{font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;margin-top:6px;color:var(--green)}
+
+/* GUARANTEE */
+.guarantee-section{padding:80px 0}
+.guarantee-box{background:linear-gradient(135deg,rgba(0,232,122,.05),rgba(0,229,255,.02));border:1px solid rgba(0,232,122,.2);border-radius:24px;padding:52px;text-align:center;position:relative;overflow:hidden}
+.guarantee-box::before{content:'';position:absolute;top:-60px;left:50%;transform:translateX(-50%);width:300px;height:200px;background:radial-gradient(ellipse,rgba(0,232,122,.08),transparent);pointer-events:none}
+.guarantee-h{font-family:'Bebas Neue',sans-serif;font-size:clamp(1.8rem,4.5vw,3rem);letter-spacing:4px;color:var(--green);margin:16px 0}
+.guarantee-p{font-size:.95rem;color:var(--muted);max-width:540px;margin:0 auto 20px;line-height:1.75}
+
+/* FAQ */
+.faq-section{padding:96px 0;border-top:1px solid var(--border)}
+.faq-item{border-bottom:1px solid var(--border)}
+.faq-q{display:flex;align-items:center;justify-content:space-between;padding:18px 0;cursor:pointer;font-weight:600;font-size:.93rem;color:#fff;user-select:none;gap:16px;transition:color .2s}
+.faq-q:hover{color:var(--cyan)}
+.faq-arrow{color:var(--muted);transition:transform .3s;flex-shrink:0;font-size:1.3rem}
+.faq-item.open .faq-arrow{transform:rotate(45deg);color:var(--cyan)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease,padding .3s ease;font-size:.87rem;color:var(--muted);line-height:1.8}
+.faq-item.open .faq-a{max-height:400px;padding-bottom:18px}
+
+/* CTA */
+.cta-section{padding:120px 0;text-align:center;position:relative;overflow:hidden}
+.cta-section::before{content:'';position:absolute;top:0;left:50%;transform:translateX(-50%);width:700px;height:400px;background:radial-gradient(ellipse,rgba(0,232,122,.07),transparent 65%);pointer-events:none}
+.cta-h{font-family:'Bebas Neue',sans-serif;font-size:clamp(2.2rem,6.5vw,5rem);letter-spacing:4px;line-height:1;color:#fff;margin-bottom:20px}
+.cta-p{font-size:1.05rem;color:var(--muted);max-width:520px;margin:0 auto 36px;line-height:1.7}
+.trust-row{display:flex;align-items:center;justify-content:center;gap:24px;flex-wrap:wrap;margin-top:24px}
+.trust-item{font-size:.78rem;color:var(--muted)}
+
+/* POLICY MODAL */
+.modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,.85);z-index:1000;display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;pointer-events:none;transition:opacity .3s}
+.modal-overlay.open{opacity:1;pointer-events:all}
+.modal-box{background:var(--s1);border:1px solid rgba(0,232,122,.2);border-radius:22px;padding:40px;max-width:460px;width:100%;position:relative;transform:translateY(20px);transition:transform .3s}
+.modal-overlay.open .modal-box{transform:translateY(0)}
+.modal-close{position:absolute;top:14px;right:14px;background:rgba(255,255,255,.05);border:1px solid var(--border);border-radius:8px;color:var(--muted);font-size:1.1rem;width:30px;height:30px;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:all .2s}
+.modal-close:hover{color:#fff;border-color:rgba(0,232,122,.3)}
+.modal-inner{text-align:center;padding:8px 0}
+.modal-icon{font-size:3rem;margin-bottom:14px}
+.modal-h{font-family:'Bebas Neue',sans-serif;font-size:1.8rem;letter-spacing:3px;color:var(--cyan);margin-bottom:10px}
+.modal-body{font-size:.87rem;color:var(--muted);line-height:1.75;margin-bottom:20px}
+.modal-btn{width:100%;padding:14px;border-radius:10px;font-size:.95rem;font-weight:800;background:linear-gradient(135deg,var(--green),#00c060);color:#000;cursor:pointer;border:none;font-family:'Barlow',sans-serif;transition:all .2s}
+.modal-btn:hover{box-shadow:0 12px 28px rgba(0,232,122,.3)}
+
+/* FOOTER */
+footer{border-top:1px solid var(--border);padding:32px 28px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px}
+.footer-logo{font-family:'Bebas Neue',sans-serif;font-size:1.2rem;letter-spacing:3px;color:var(--cyan)}
+.footer-logo span{color:var(--orange)}
+.footer-links{display:flex;gap:20px;list-style:none;flex-wrap:wrap}
+.footer-links button,.footer-links a{font-size:.78rem;color:var(--muted);transition:color .2s;background:none;border:none;cursor:pointer;font-family:'Barlow',sans-serif}
+.footer-links button:hover,.footer-links a:hover{color:var(--text)}
+.footer-copy{font-size:.72rem;color:var(--muted)}
+
+/* UTILS */
+.toast{position:fixed;bottom:22px;right:22px;z-index:2000;background:var(--s1);border:1px solid rgba(0,232,122,.3);border-radius:12px;padding:13px 18px;display:flex;align-items:center;gap:9px;font-size:.85rem;font-weight:600;color:#fff;box-shadow:0 20px 40px rgba(0,0,0,.5);transform:translateY(80px);opacity:0;transition:all .4s cubic-bezier(.34,1.56,.64,1)}
+.toast.show{transform:translateY(0);opacity:1}
+.scroll-top-btn{position:fixed;bottom:22px;left:22px;z-index:500;width:38px;height:38px;border-radius:9px;background:var(--s1);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:.9rem;cursor:pointer;transition:all .3s;opacity:0;pointer-events:none}
+.scroll-top-btn.vis{opacity:1;pointer-events:all}
+.scroll-top-btn:hover{border-color:rgba(0,232,122,.3);color:var(--green)}
+
+/* RESPONSIVE */
+@media(max-width:900px){.features-grid,.content-grid{grid-template-columns:1fr 1fr}.pain-grid{grid-template-columns:1fr}}
+@media(max-width:640px){
+  .features-grid,.pain-grid,.content-grid{grid-template-columns:1fr}
+  .nav-links,.btn-nav{display:none}.nav-mob-btn{display:block}
+  .hero-h1{font-size:2.8rem}.free-box{padding:28px 18px}
+  .s-panel{padding:22px 18px}.strategy-tabs{gap:4px}.s-tab{font-size:.75rem;padding:9px 12px}
+  .guarantee-box{padding:32px 20px}.hero-metrics{border-radius:12px}
+}
+
+/* ── CHATBOT ── */
+#cb-bubble{
+  position:fixed;bottom:72px;right:22px;z-index:600;
+  width:56px;height:56px;border-radius:50%;
+  background:linear-gradient(135deg,var(--green),#00c060);
+  border:none;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.55rem;
+  box-shadow:0 8px 28px rgba(0,232,122,.4);
+  transition:transform .2s,box-shadow .2s;
+  animation:bubblePop .5s cubic-bezier(.34,1.56,.64,1) 1.2s both;
+}
+@keyframes bubblePop{from{opacity:0;transform:scale(.5)}to{opacity:1;transform:scale(1)}}
+#cb-bubble:hover{transform:scale(1.08);box-shadow:0 12px 36px rgba(0,232,122,.5)}
+#cb-bubble .cb-notif{
+  position:absolute;top:-3px;right:-3px;
+  width:14px;height:14px;border-radius:50%;
+  background:var(--orange);border:2px solid var(--bg);
+  animation:blink 1.5s ease infinite;
+}
+#cb-window{
+  position:fixed;bottom:140px;right:22px;z-index:600;
+  width:360px;max-width:calc(100vw - 44px);
+  height:520px;max-height:calc(100vh - 180px);
+  background:var(--s1);
+  border:1px solid rgba(0,232,122,.22);
+  border-radius:20px;
+  display:flex;flex-direction:column;
+  box-shadow:0 24px 60px rgba(0,0,0,.6);
+  transform:scale(.92) translateY(20px);
+  transform-origin:bottom right;
+  opacity:0;pointer-events:none;
+  transition:transform .28s cubic-bezier(.34,1.3,.64,1),opacity .22s ease;
+}
+#cb-window.open{opacity:1;pointer-events:all;transform:scale(1) translateY(0)}
+.cb-head{
+  display:flex;align-items:center;gap:12px;
+  padding:14px 16px;
+  border-bottom:1px solid var(--border);
+  border-radius:20px 20px 0 0;
+  background:rgba(0,232,122,.05);
+  flex-shrink:0;
+}
+.cb-avatar{
+  width:36px;height:36px;border-radius:50%;
+  background:linear-gradient(135deg,var(--green),#00c060);
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.1rem;flex-shrink:0;
+}
+.cb-head-info{flex:1}
+.cb-head-name{font-weight:700;color:#fff;font-size:.88rem}
+.cb-head-status{font-size:.72rem;color:var(--green);display:flex;align-items:center;gap:5px}
+.cb-head-status::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--green);display:inline-block;animation:blink 1.5s ease infinite}
+#cb-close{background:none;border:none;color:var(--muted);font-size:1.2rem;cursor:pointer;padding:4px;transition:color .2s;line-height:1}
+#cb-close:hover{color:#fff}
+.cb-msgs{
+  flex:1;overflow-y:auto;padding:16px;
+  display:flex;flex-direction:column;gap:10px;
+  scroll-behavior:smooth;
+}
+.cb-msgs::-webkit-scrollbar{width:4px}
+.cb-msgs::-webkit-scrollbar-track{background:transparent}
+.cb-msgs::-webkit-scrollbar-thumb{background:var(--border);border-radius:2px}
+.cb-msg{max-width:82%;padding:10px 14px;border-radius:14px;font-size:.84rem;line-height:1.6;animation:msgIn .25s ease both}
+@keyframes msgIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.cb-msg.bot{background:var(--s2);color:var(--text);border-radius:14px 14px 14px 4px;align-self:flex-start}
+.cb-msg.user{background:linear-gradient(135deg,var(--green),#00c060);color:#000;font-weight:600;border-radius:14px 14px 4px 14px;align-self:flex-end}
+.cb-typing{display:flex;align-items:center;gap:5px;padding:12px 16px;background:var(--s2);border-radius:14px 14px 14px 4px;align-self:flex-start;width:60px}
+.cb-typing span{width:7px;height:7px;border-radius:50%;background:var(--muted);animation:typeDot 1.2s ease infinite}
+.cb-typing span:nth-child(2){animation-delay:.2s}
+.cb-typing span:nth-child(3){animation-delay:.4s}
+@keyframes typeDot{0%,80%,100%{transform:scale(.7);opacity:.4}40%{transform:scale(1);opacity:1}}
+.cb-foot{
+  padding:10px 12px;border-top:1px solid var(--border);
+  display:flex;gap:8px;flex-shrink:0;
+}
+#cb-input{
+  flex:1;background:var(--s2);border:1px solid var(--border);
+  border-radius:10px;padding:10px 14px;
+  color:#fff;font-family:'Barlow',sans-serif;font-size:.85rem;
+  outline:none;transition:border-color .2s;resize:none;height:42px;
+  line-height:1.4;
+}
+#cb-input:focus{border-color:rgba(0,232,122,.35)}
+#cb-input::placeholder{color:var(--muted)}
+#cb-send{
+  width:42px;height:42px;border-radius:10px;flex-shrink:0;
+  background:linear-gradient(135deg,var(--green),#00c060);
+  border:none;cursor:pointer;font-size:1.1rem;
+  display:flex;align-items:center;justify-content:center;
+  transition:all .2s;
+}
+#cb-send:hover{transform:scale(1.07);box-shadow:0 6px 18px rgba(0,232,122,.4)}
+#cb-send:disabled{opacity:.5;cursor:not-allowed;transform:none}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<header id="site-header">
+  <div class="wrap nav-inner">
+    <div class="logo">CLOSE<span>AI</span></div>
+    <ul class="nav-links">
+      <li><a href="#features" onclick="go('features')">What You Get</a></li>
+      <li><a href="#strategy" onclick="go('strategy')">Strategy Vault</a></li>
+      <li><a href="#guarantee" onclick="go('guarantee')">Guarantee</a></li>
+      <li><a href="#faq" onclick="go('faq')">FAQ</a></li>
+    </ul>
+    <button class="btn-nav" onclick="go('strategy')">Open Strategy Vault →</button>
+    <button class="nav-mob-btn" onclick="toggleMob()">☰</button>
+  </div>
+  <div class="mob-menu" id="mob">
+    <a href="#features" onclick="closeMob();go('features')">What You Get</a>
+    <a href="#strategy" onclick="closeMob();go('strategy')">Strategy Vault</a>
+    <a href="#guarantee" onclick="closeMob();go('guarantee')">Guarantee</a>
+    <a href="#faq" onclick="closeMob();go('faq')">FAQ</a>
+    <button class="btn-primary" style="width:100%;margin-top:6px" onclick="closeMob();go('strategy')">Open Strategy Vault — Free →</button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-glow"></div><div class="hero-glow2"></div>
+  <div class="hero-badge"><span class="dot"></span>🎁 100% Free — No Sign-Up. No Email. No Catch.</div>
+  <h1 class="hero-h1">
+    STOP LOSING DEALS<br>
+    YOU SHOULD HAVE <span class="hl-o">WON.</span><br>
+    <span class="hl">CLOSE 20–40% MORE</span><br>
+    IN 14 DAYS.
+  </h1>
+  <p class="hero-sub">For <strong>coaches, consultants, and agency owners</strong> who get leads but lose them in the call. CLOSE AI gives you the scripts, frameworks, and tools to close more — with zero gates and zero cost.</p>
+  <div class="hero-free-pill">✓ No sign-up &nbsp;•&nbsp; ✓ No email required &nbsp;•&nbsp; ✓ No credit card &nbsp;•&nbsp; ✓ Instant access to everything</div>
+  <div class="hero-cta-row">
+    <button class="btn-primary" onclick="go('strategy')">Access Everything Free — No Sign-Up →</button>
+    <button class="btn-ghost" onclick="go('features')">📋 See What's Included</button>
+  </div>
+  <div class="hero-metrics fade-up">
+    <div class="hm-item"><div class="hm-num" style="color:var(--green)">+31%</div><div class="hm-lbl">Avg Close Rate Lift</div></div>
+    <div class="hm-item"><div class="hm-num" style="color:var(--cyan)">14</div><div class="hm-lbl">Days to First Results</div></div>
+    <div class="hm-item"><div class="hm-num" style="color:var(--gold)">4,800+</div><div class="hm-lbl">Active Closers</div></div>
+    <div class="hm-item"><div class="hm-num" style="color:var(--green)">FREE</div><div class="hm-lbl">Always & Forever</div></div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-wrap">
+  <div class="marquee-inner">
+    <div class="marquee-item"><span class="dot">✦</span> No Sign-Up Required</div>
+    <div class="marquee-item"><span class="dot">✦</span> Objection Killer AI</div>
+    <div class="marquee-item"><span class="dot">✦</span> Closing Script Generator</div>
+    <div class="marquee-item"><span class="dot">✦</span> Revenue Leakage Report</div>
+    <div class="marquee-item"><span class="dot">✦</span> 100% Free Forever</div>
+    <div class="marquee-item"><span class="dot">✦</span> DM Scripts Included</div>
+    <div class="marquee-item"><span class="dot">✦</span> 7-Day Revenue Blueprint</div>
+    <div class="marquee-item"><span class="dot">✦</span> Full Strategy Vault</div>
+    <div class="marquee-item"><span class="dot">✦</span> No Sign-Up Required</div>
+    <div class="marquee-item"><span class="dot">✦</span> Objection Killer AI</div>
+    <div class="marquee-item"><span class="dot">✦</span> Closing Script Generator</div>
+    <div class="marquee-item"><span class="dot">✦</span> Revenue Leakage Report</div>
+    <div class="marquee-item"><span class="dot">✦</span> 100% Free Forever</div>
+    <div class="marquee-item"><span class="dot">✦</span> DM Scripts Included</div>
+    <div class="marquee-item"><span class="dot">✦</span> 7-Day Revenue Blueprint</div>
+    <div class="marquee-item"><span class="dot">✦</span> Full Strategy Vault</div>
+  </div>
+</div>
+
+<!-- PAIN -->
+<section class="pain-section">
+  <div class="wrap">
+    <div class="wrap-narrow" style="padding:0">
+      <div class="section-eyebrow ey-red fade-up">Why You're Leaving Money on the Table</div>
+      <h2 class="section-h2 fade-up" style="text-align:center">YOU'RE NOT LOSING BECAUSE<br>YOUR OFFER IS <span style="color:var(--red)">BAD.</span></h2>
+      <p class="section-sub fade-up" style="margin:0 auto 48px">You're losing because of small, fixable mistakes in your sales calls that nobody ever shows you. The average coach or consultant loses 3–5 deals a month they should have closed — €6,000–€10,000 bleeding out every month.</p>
+    </div>
+    <div class="pain-grid fade-up">
+      <div class="pain-card"><div class="pc-icon">💸</div><div><div class="pc-title">"They said they'd think about it" — and vanished</div><div class="pc-body">You didn't address the real hidden objection. You let them off the hook at the exact moment you needed to lean in.</div></div></div>
+      <div class="pain-card"><div class="pc-icon">🧊</div><div><div class="pc-title">Price objections shut you down cold</div><div class="pc-body">"It's too expensive" and your brain goes blank. You discount, negotiate, give up — and lose the deal anyway.</div></div></div>
+      <div class="pain-card"><div class="pc-icon">🔁</div><div><div class="pc-title">You make the same mistakes on every call</div><div class="pc-body">Without feedback, you repeat the same patterns. Nobody has ever shown you exactly where you lose them.</div></div></div>
+      <div class="pain-card"><div class="pc-icon">📉</div><div><div class="pc-title">You can't scale because closing is inconsistent</div><div class="pc-body">Good months, bad months. You can't predict revenue because your close rate swings wildly. You can't hire until you fix this.</div></div></div>
+    </div>
+    <div class="truth-box fade-up" style="margin-top:24px">
+      <p style="font-size:1rem;font-weight:700;color:#fff;margin-bottom:8px">The brutal math:</p>
+      <p style="font-size:.9rem;color:var(--muted);line-height:1.75">If you close 3 out of 10 calls now and get to just 4 out of 10 — that's <strong style="color:#fff">33% more revenue from the same leads</strong>. At €3,000 per client, 10 calls/month: €3,000 extra per month. €36,000 per year. From one extra close. The tools to get there are free and below.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features-section" id="features">
+  <div class="wrap" style="text-align:center">
+    <div class="section-eyebrow ey-cyan fade-up">Everything Included. No Sign-Up. No Email.</div>
+    <h2 class="section-h2 fade-up">9 TOOLS TO CLOSE MORE.<br><span style="color:var(--green)">ALL FREE. ALL INSTANT.</span></h2>
+    <p class="section-sub fade-up" style="margin:0 auto">Every feature exists for one reason: more deals closed. No accounts, no paywalls, no forms — just open and use.</p>
+    <div class="features-grid fade-up">
+      <div class="feat-card hot"><div class="fc-icon">🎙️</div><div class="fc-title">Real-Time Sales Call Analysis</div><div class="fc-body">Upload or record your call. AI breaks down every moment — what triggered resistance, where you lost control, what the prospect needed to hear. Line by line.</div><div class="fc-result">→ Spot your #1 revenue leak in 20 min</div></div>
+      <div class="feat-card"><div class="fc-icon">🗡️</div><div class="fc-title">Objection Killer Engine</div><div class="fc-body">Type in the objection. Get 5 battle-tested responses ranked by conversion rate, tailored to your offer and your client's exact words.</div><div class="fc-result">→ Never freeze on an objection again</div></div>
+      <div class="feat-card"><div class="fc-icon">📝</div><div class="fc-title">Custom Closing Script Builder</div><div class="fc-body">Input your offer, audience, and price point. Get a full close-ready script with transitions, reframes, and assumptive closes built for you.</div><div class="fc-result">→ Close with confidence, not guesswork</div></div>
+      <div class="feat-card"><div class="fc-icon">📊</div><div class="fc-title">Revenue Leakage Report</div><div class="fc-body">After each call: a scored report on Rapport, Discovery Quality, Objection Handling, and Close Attempt — with specific fixes for each area.</div><div class="fc-result">→ Know exactly what to fix next call</div></div>
+      <div class="feat-card"><div class="fc-icon">🧠</div><div class="fc-title">AI Sales Coach (Chat)</div><div class="fc-body">Ask anything: "Why did I lose this deal?" "How do I handle someone who says they need to think?" Get real answers, not generic tips. Unlimited.</div><div class="fc-result">→ Top 1% closer on demand 24/7</div></div>
+      <div class="feat-card hot"><div class="fc-icon">🔥</div><div class="fc-title">Simulation Arena</div><div class="fc-body">Practice with 12 AI buyer personas before the real call. The Skeptic, The Price Shopper, The C-Suite Exec. Unlimited reps. No leads burned.</div><div class="fc-result">→ Walk into every call pre-warmed</div></div>
+      <div class="feat-card"><div class="fc-icon">📱</div><div class="fc-title">DM & Outreach Scripts</div><div class="fc-body">Cold DM scripts for Instagram and LinkedIn that open conversations without feeling pushy. Pre-tested for coaches and consultants.</div><div class="fc-result">→ Fill your calendar without paid ads</div></div>
+      <div class="feat-card"><div class="fc-icon">📈</div><div class="fc-title">14-Day Close Rate Tracker</div><div class="fc-body">Track your close rate over time. See your score improve week by week. Data-backed proof of your growth.</div><div class="fc-result">→ Measurable ROI from day one</div></div>
+      <div class="feat-card"><div class="fc-icon">🎯</div><div class="fc-title">High-Ticket Close Framework</div><div class="fc-body">The exact framework for closing €1,500–€5,000 offers. How to position price, handle "I can't afford it," and create urgency without being pushy.</div><div class="fc-result">→ Scale to high-ticket faster</div></div>
+    </div>
+    <div style="margin-top:44px" class="fade-up">
+      <button class="btn-primary" style="font-size:1.05rem;padding:18px 48px" onclick="go('strategy')">Go to the Strategy Vault — Free & Instant →</button>
+    </div>
+  </div>
+</section>
+
+<!-- FREE BOX -->
+<section class="free-section">
+  <div class="wrap-narrow">
+    <div class="section-eyebrow ey-green fade-up">Zero Gates. Zero Forms. Zero Cost.</div>
+    <h2 class="section-h2 fade-up" style="text-align:center">EVERYTHING BELOW IS <span style="color:var(--green)">YOURS NOW.</span></h2>
+    <p class="section-sub fade-up" style="margin:0 auto 32px;text-align:center">Scroll down, use the tabs in the Strategy Vault, copy the scripts, run the plan. No account needed. Ever.</p>
+    <div class="free-box fade-up">
+      <div class="free-grid">
+        <div class="free-row"><div class="fr-icon">🎙️</div><div><div class="fr-name">Full AI Sales Call Analysis</div><div class="fr-desc">Upload unlimited calls. Line-by-line breakdown with revenue leakage score.</div></div><div class="fr-badge">FREE</div></div>
+        <div class="free-row"><div class="fr-icon">📝</div><div><div class="fr-name">Custom Closing Script Builder</div><div class="fr-desc">Unlimited scripts tailored to your exact offer and audience.</div></div><div class="fr-badge">FREE</div></div>
+        <div class="free-row"><div class="fr-icon">🗡️</div><div><div class="fr-name">Objection Killer Engine (200+ responses)</div><div class="fr-desc">Every objection you'll face, 5 proven responses each.</div></div><div class="fr-badge">FREE</div></div>
+        <div class="free-row"><div class="fr-icon">🔥</div><div><div class="fr-name">Simulation Arena — All 12 Personas</div><div class="fr-desc">Practice against The Skeptic, The Price Bomber, The C-Suite. Unlimited reps.</div></div><div class="fr-badge">FREE</div></div>
+        <div class="free-row"><div class="fr-icon">📱</div><div><div class="fr-name">3 Cold DM Script Templates</div><div class="fr-desc">Instagram + LinkedIn. Pre-tested. Opens conversations that convert.</div></div><div class="fr-badge">FREE</div></div>
+        <div class="free-row"><div class="fr-icon">📋</div><div><div class="fr-name">High-Ticket Sales Call Script</div><div class="fr-desc">The exact script to close €1,500–€5,000 offers. Phase by phase.</div></div><div class="fr-badge">FREE</div></div>
+        <div class="free-row"><div class="fr-icon">🗓️</div><div><div class="fr-name">7-Day Revenue Execution Plan</div><div class="fr-desc">Daily actions to reach €1k–€10k in 7 days. No fluff.</div></div><div class="fr-badge">FREE</div></div>
+        <div class="free-row"><div class="fr-icon">🤖</div><div><div class="fr-name">Full Strategy Vault Access</div><div class="fr-desc">DM scripts, content ideas, lead magnet, funnel blueprint — all of it.</div></div><div class="fr-badge">FREE</div></div>
+      </div>
+      <button class="btn-primary" style="font-size:1rem;padding:17px 44px" onclick="go('strategy')">Open the Strategy Vault Now →</button>
+      <p style="font-size:.75rem;color:var(--muted);margin-top:12px">No email. No account. Just scroll down.</p>
+    </div>
+  </div>
+</section>
+
+<!-- STRATEGY VAULT -->
+<section class="strategy-section" id="strategy">
+  <div class="wrap">
+    <div class="section-eyebrow ey-purple fade-up">Free. No Sign-Up. Use It Right Now.</div>
+    <h2 class="section-h2 fade-up" style="text-align:center">THE STRATEGY <span style="color:var(--purple)">VAULT</span></h2>
+    <p class="section-sub fade-up" style="margin:0 auto 0;text-align:center">Click any tab and use it immediately. Copy the scripts, follow the plan, run the calls. Everything is open.</p>
+    <div class="strategy-tabs fade-up">
+      <div class="s-tab active" onclick="switchTab(0)">📱 DM Scripts</div>
+      <div class="s-tab" onclick="switchTab(1)">🎬 Content Ideas</div>
+      <div class="s-tab" onclick="switchTab(2)">🧲 Lead Magnet</div>
+      <div class="s-tab" onclick="switchTab(3)">🔀 Sales Funnel</div>
+      <div class="s-tab" onclick="switchTab(4)">📞 Call Script</div>
+      <div class="s-tab" onclick="switchTab(5)">🗓️ 7-Day Plan</div>
+    </div>
+
+    <!-- TAB 0: DM SCRIPTS -->
+    <div class="s-panel active" id="tab-0">
+      <div class="panel-h">3 DM SCRIPTS THAT CONVERT</div>
+      <div class="panel-sub">Use these on Instagram and LinkedIn to start conversations that lead to sales calls. Send 20–30 per day — you will get replies. Hit "Copy" to grab any script instantly.</div>
+      <div class="dm-script">
+        <div class="dm-label">
+          <span class="dm-badge dm-b1">Script #1 — The Observation Open</span>
+          <span class="dm-platform">Instagram DM • Coaches & Consultants</span>
+          <button class="copy-btn" onclick="copyText('s0',this)">Copy</button>
+        </div>
+        <div class="dm-text" id="s0">Hey [Name], just went through your content — you clearly know your stuff.
+
+Quick question (genuinely curious): what's your close rate on sales calls right now?
+
+Asking because most coaches/consultants I talk to are sitting on a 20–35% rate when they should be at 50%+. And it's almost never the offer that's the problem.</div>
+        <div class="dm-note">💡 Opens with a compliment, asks a qualifying question they can't ignore, creates curiosity without pitching. Wait for a reply before mentioning anything else.</div>
+      </div>
+      <div class="dm-script">
+        <div class="dm-label">
+          <span class="dm-badge dm-b2">Script #2 — The Problem Mirror</span>
+          <span class="dm-platform">LinkedIn DM • Agency Owners & Info-Product Sellers</span>
+          <button class="copy-btn" onclick="copyText('s1',this)">Copy</button>
+        </div>
+        <div class="dm-text" id="s1">Hi [Name], I help [coaches/agency owners] increase their close rate by 20–40% in 14 days using AI call analysis — without hiring a sales coach or changing their offer.
+
+I saw you [recently posted about X / run a Y agency / offer Z program].
+
+If you're getting leads but losing too many in the call, I have something that might be worth 5 minutes of your time.
+
+Worth a quick look?</div>
+        <div class="dm-note">💡 States outcome + timeframe + mechanism. Personalizes with a real observation. Ends with a low-commitment question that's easy to say yes to. Don't paste your link yet — wait for "yes."</div>
+      </div>
+      <div class="dm-script">
+        <div class="dm-label">
+          <span class="dm-badge dm-b3">Script #3 — The Free Value Drop</span>
+          <span class="dm-platform">Instagram/LinkedIn • Warm Leads & People Who Engaged</span>
+          <button class="copy-btn" onclick="copyText('s2',this)">Copy</button>
+        </div>
+        <div class="dm-text" id="s2">Hey [Name]! Saw you [liked my post / commented on X] — figured I'd reach out directly.
+
+I put together a free breakdown called "The 5 Mistakes Killing Your Close Rate" — it's a 2-page PDF that most coaches I share it with say immediately explains why they're losing deals.
+
+Want me to send it over? Totally free, no catch.</div>
+        <div class="dm-note">💡 Uses the lead magnet as the opener — zero pitch, pure value. Once they consume it, follow up: "Which mistake hit you hardest?" and transition naturally. Highest-converting DM structure for coaches.</div>
+      </div>
+    </div>
+
+    <!-- TAB 1: CONTENT IDEAS -->
+    <div class="s-panel" id="tab-1">
+      <div class="panel-h">5 VIRAL CONTENT IDEAS</div>
+      <div class="panel-sub">These formats work on TikTok, Reels, and LinkedIn. They attract your exact ICP — people who get leads but struggle to close. Post daily for 7 days using these as your rotation.</div>
+      <div class="content-grid">
+        <div class="content-card"><div class="content-hook">🎬 "I analyzed 50 sales calls. Here's the ONE moment where coaches lose every deal — watch for it."</div><div class="content-why">Curiosity + specific number. Show the exact moment in a demo call where prospects disengage. Point at the screen. CTA: "I built an AI that catches this for you — link in bio."</div><div class="content-format">TikTok / Reel • Screen recording + face cam • 45–75 sec</div></div>
+        <div class="content-card"><div class="content-hook">🎬 "POV: You just lost a €3,000 client because of this one sentence you didn't know was killing your close."</div><div class="content-why">Relatable loss + curiosity gap. Recreate the wrong sentence in a roleplay, then show the AI's diagnosis. Makes the problem visceral and the solution obvious.</div><div class="content-format">TikTok Roleplay • Text overlay + voiceover • 30–45 sec</div></div>
+        <div class="content-card"><div class="content-hook">🎬 "Here's how I went from 30% to 58% close rate in 21 days — using AI (not a sales coach)"</div><div class="content-why">Personal transformation + mechanism. Show before/after metrics. Talk through what changed. Builds authority while demonstrating the product's value without feeling like an ad.</div><div class="content-format">Talking-head / LinkedIn video • 60–90 sec • Show screenshots</div></div>
+        <div class="content-card"><div class="content-hook">🎬 "The 3 words that kill high-ticket closes every time (most coaches say them without knowing)"</div><div class="content-why">Specific, listicle, FOMO. Reveal the 3 words in the video — each word gets 10 seconds. CTA: "I'll analyze your call and find yours — DM me 'CLOSE'."</div><div class="content-format">Reel / TikTok • Fast cuts + text overlay • 30–40 sec</div></div>
+        <div class="content-card" style="grid-column:span 2"><div class="content-hook">🎬 "I let AI analyze my worst sales call ever. Here's what it said — and what it cost me."</div><div class="content-why">Vulnerability + specific outcome. Record yourself uploading a real call into CLOSE AI. Show the revenue leakage score live. Read the feedback out loud. This is product demo + personal story in one — will be shared widely because it's real and useful.</div><div class="content-format">Screen share + face cam • 90–120 sec • LinkedIn + YouTube Short + TikTok</div></div>
+      </div>
+    </div>
+
+    <!-- TAB 2: LEAD MAGNET -->
+    <div class="s-panel" id="tab-2">
+      <div class="panel-h">THE LEAD MAGNET THAT FILLS YOUR PIPELINE FAST</div>
+      <div class="panel-sub">One lead magnet. Deliverable in under 24 hours. Converts faster than any freebie because it solves a pain point they feel right now.</div>
+      <div class="lm-box">
+        <div class="lm-title">"THE 5 MISTAKES KILLING YOUR CLOSE RATE" — 2-PAGE PDF</div>
+        <p style="font-size:.85rem;color:var(--muted);line-height:1.7">A 2-page cheat sheet they'll read in 4 minutes and think "how did this know exactly what I'm doing wrong?" — that's when they become buyers.</p>
+        <div class="lm-steps">
+          <div class="lm-step"><div class="lm-num">1</div><div class="lm-text"><strong style="color:#fff">Mistake #1: Pitching before the pain is big enough.</strong> Most coaches jump to the offer before the prospect feels urgency. Result: "I'll think about it." Fix: 3 discovery questions that amplify pain.</div></div>
+          <div class="lm-step"><div class="lm-num">2</div><div class="lm-text"><strong style="color:#fff">Mistake #2: Accepting "it's too expensive" at face value.</strong> "Too expensive" is never about money — it's a perceived value gap. The 1 question that uncovers the real objection.</div></div>
+          <div class="lm-step"><div class="lm-num">3</div><div class="lm-text"><strong style="color:#fff">Mistake #3: Asking for the close too early or too late.</strong> The right close window lasts 90 seconds. How to recognize it and hit it every time.</div></div>
+          <div class="lm-step"><div class="lm-num">4</div><div class="lm-text"><strong style="color:#fff">Mistake #4: Talking too much, listening too little.</strong> The prospect's words contain the close. If you're talking more than 40% of the time, you're losing deals right now.</div></div>
+          <div class="lm-step"><div class="lm-num">5</div><div class="lm-text"><strong style="color:#fff">Mistake #5: No urgency. No deadline. No reason to decide now.</strong> Without a real "why now," prospects delay forever. Ethical urgency frameworks that don't feel forced.</div></div>
+        </div>
+        <div style="margin-top:20px;padding:16px;background:rgba(0,229,255,.06);border-radius:10px;border:1px solid rgba(0,229,255,.15)">
+          <p style="font-size:.83rem;color:var(--text);line-height:1.7"><strong style="color:var(--cyan)">How to deploy it:</strong> Build in Canva (2 pages, dark design). Share via DM Script #3. Post on Instagram Story: "DM me FREE to get it." Every person who downloads it gets PDF → 1 follow-up DM → Offer presented. This funnel alone can generate 5–10 qualified leads within 48 hours.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 3: FUNNEL -->
+    <div class="s-panel" id="tab-3">
+      <div class="panel-h">THE SIMPLE FUNNEL: LEAD → CALL → CLOSE</div>
+      <div class="panel-sub">No tech stack. No ads. Five steps. One goal: booked calls that close. The fastest path from zero to first €1,000.</div>
+      <div class="funnel-steps">
+        <div class="funnel-step"><div class="funnel-num" style="border-color:rgba(0,229,255,.3);color:var(--cyan)">1</div><div class="funnel-content"><div class="funnel-title">ATTRACT — 20–30 DMs/day + 1 content piece/day</div><div class="funnel-body">Send DM Script #1 or #3 to 20 targeted profiles (coaches/consultants with 1k–50k followers in your niche). Post one content piece daily from the Content tab. Goal: 5–10 replies per day within 72 hours.</div><span class="funnel-tag" style="background:rgba(0,229,255,.1);color:var(--cyan);border:1px solid rgba(0,229,255,.2)">Tools: Instagram, LinkedIn, Canva for PDF</span></div></div>
+        <div class="funnel-step"><div class="funnel-num" style="border-color:rgba(255,190,0,.3);color:var(--gold)">2</div><div class="funnel-content"><div class="funnel-title">QUALIFY — Drop the lead magnet, ask 2 questions</div><div class="funnel-body">After initial reply: share the free PDF. Follow up 24h later: "Which mistake hit you hardest?" If they engage, ask: (1) "How many sales calls per week?" and (2) "What's your offer price?" If the answers show potential, move to step 3.</div><span class="funnel-tag" style="background:rgba(255,190,0,.1);color:var(--gold);border:1px solid rgba(255,190,0,.2)">Target: 2–3 qualified prospects per day</span></div></div>
+        <div class="funnel-step"><div class="funnel-num" style="border-color:rgba(0,232,122,.3);color:var(--green)">3</div><div class="funnel-content"><div class="funnel-title">BOOK — Invite to a free 20-min "Close Rate Audit"</div><div class="funnel-body">DM: "Based on what you've shared, I think I can show you your top 3 revenue leaks in a free 20-min audit. No pitch — just a look at your calls. Would that be useful?" Use Calendly (free) to book. This framing eliminates resistance.</div><span class="funnel-tag" style="background:rgba(0,232,122,.1);color:var(--green);border:1px solid rgba(0,232,122,.2)">Target: 1–2 calls booked per day</span></div></div>
+        <div class="funnel-step"><div class="funnel-num" style="border-color:rgba(255,77,28,.3);color:var(--orange)">4</div><div class="funnel-content"><div class="funnel-title">CLOSE — Run the audit using the Call Script tab</div><div class="funnel-body">The "audit" IS the sales call. Analyze their situation, present 3 specific problems, then show how CLOSE AI solves each one live. The close follows naturally from the value delivered — no hard selling needed.</div><span class="funnel-tag" style="background:rgba(255,77,28,.1);color:var(--orange);border:1px solid rgba(255,77,28,.2)">Target: 40–60% close rate on these calls</span></div></div>
+        <div class="funnel-step"><div class="funnel-num" style="border-color:rgba(162,89,255,.3);color:var(--purple)">5</div><div class="funnel-content"><div class="funnel-title">SCALE — Double what's working after week 1</div><div class="funnel-body">After 7 days: identify your best-converting DM script and double its volume. Turn your best content piece into 3 variations. Add one new channel (TikTok or YouTube Shorts). Once you know what converts, the machine runs itself.</div><span class="funnel-tag" style="background:rgba(162,89,255,.1);color:var(--purple);border:1px solid rgba(162,89,255,.2)">Goal: consistent 5–10 calls/week booked</span></div></div>
+      </div>
+    </div>
+
+    <!-- TAB 4: CALL SCRIPT -->
+    <div class="s-panel" id="tab-4">
+      <div class="panel-h">THE SALES CALL SCRIPT</div>
+      <div class="panel-sub">Use on your 20-minute "Close Rate Audit" calls. Follow the phases in order. Do not skip Discovery — it's where the close actually happens. Total time: 18–25 minutes.</div>
+      <div class="call-script">
+        <div class="cs-block"><div class="cs-phase" style="color:var(--cyan)">Phase 1: Permission + Agenda (0–2 min)</div><div class="cs-line">"Thanks for jumping on. Quick agenda — I'm going to ask you a few questions about your current sales process, identify 2–3 specific leaks in your close rate, and then show you exactly how our tool fixes them. Sound good? And by the way — if at the end you don't see clear value, just say so. Deal?"</div><div class="cs-note">Why: Giving them an "out" paradoxically lowers resistance. They relax. The whole call changes.</div></div>
+        <div class="cs-block"><div class="cs-phase" style="color:var(--gold)">Phase 2: Discovery — Find the Bleeding (2–10 min)</div><div class="cs-line">"How many sales calls are you doing per month right now?"<br><br>"Out of those, what's your close rate roughly?"<br><br>[Do the math out loud:] "So you're leaving about [€X × lost calls] on the table every month. Does that feel accurate?"<br><br>"Walk me through your toughest objection — what do prospects say when they don't buy?"</div><div class="cs-note">Why: They're telling you exactly why they need you. Write down their exact words — you'll use them verbatim when you present.</div></div>
+        <div class="cs-block"><div class="cs-phase" style="color:var(--orange)">Phase 3: Amplify — Make the Cost of Inaction Real (10–13 min)</div><div class="cs-line">"If we did nothing — what does that look like 6 months from now? Same close rate, same lost deals?"<br><br>"Over a year, that [€X/month] is [€12X]. That's [their dream outcome] not happening."<br><br>[Short pause.] "Is this something you want to solve, or are you okay living with it?"</div><div class="cs-note">Why: The decision to move forward happens here, not when you present the price.</div></div>
+        <div class="cs-block"><div class="cs-phase" style="color:var(--green)">Phase 4: Present — Demo Tied to Their Problems (13–18 min)</div><div class="cs-line">"Let me show you exactly what CLOSE AI does — connected directly to what you just told me."<br><br>[Navigate to the specific feature that solves their stated problem.]<br><br>"You said your biggest objection is [their exact words]. Here's the Objection Killer handling that..." [show it]<br><br>"You said you never know what you're doing wrong on calls. Here's what the call analysis report looks like after uploading one..." [show it]</div><div class="cs-note">Why: You're not pitching features — you're solving the exact problems they described. Closing feels like a conclusion, not a push.</div></div>
+        <div class="cs-block"><div class="cs-phase" style="color:var(--purple)">Phase 5: Close (18–22 min)</div><div class="cs-line">"Based on what we've covered — your [X] calls/month, your [Y%] close rate, and the [specific objection] you're losing on — CLOSE AI is the right fit. And it's completely free, so there's literally no risk.<br><br>I can walk you through the platform right now and you'll be set up in the next 5 minutes. Want to do that?"</div><div class="cs-note">Why: Assumptive close without pressure. If they hesitate: "What would need to be true for this to be an easy yes?" Then stop talking and listen.</div></div>
+        <div class="cs-block" style="border-color:rgba(255,190,0,.2);background:rgba(255,190,0,.03)"><div class="cs-phase" style="color:var(--gold)">OBJECTION HANDLERS</div><div class="cs-line"><strong style="color:#fff">"I don't have time right now"</strong> → "That's exactly why this works. Upload a call, get a full report in 20 minutes. No onboarding. I can show you right now — takes 3 minutes."<br><br><strong style="color:#fff">"Is there really no catch?"</strong> → "None. We grow through word-of-mouth — users who get results share it. That's the entire model."<br><br><strong style="color:#fff">"I need to think about it"</strong> → "Totally fair. What specifically? Because it's free — the only decision is whether you want to fix your close rate or not."</div></div>
+      </div>
+    </div>
+
+    <!-- TAB 5: 7-DAY PLAN -->
+    <div class="s-panel" id="tab-5">
+      <div class="panel-h">7-DAY REVENUE EXECUTION PLAN</div>
+      <div class="panel-sub">Every action leads directly to revenue within 7 days. Solo operator. Zero ad spend. Only moves that close deals this week.</div>
+      <div class="plan-days">
+        <div class="plan-day hl-g"><div class="pd-day" style="color:var(--cyan)">D1</div><div class="pd-body"><div class="pd-title">Setup & First Outreach (2–3 hrs)</div><div class="pd-tasks">① Build your Canva lead magnet PDF using the content in the Lead Magnet tab. ② Set up a free Calendly for "Close Rate Audit" calls. ③ Write your outcome-focused bio on Instagram + LinkedIn: "I help coaches close 20–40% more deals." ④ Send DM Script #1 to 30 targeted profiles. ⑤ Post content piece #1.</div><div class="pd-target">Goal: 30 DMs sent • 1 content piece live • Calendly ready</div></div></div>
+        <div class="plan-day"><div class="pd-day" style="color:var(--muted)">D2</div><div class="pd-body"><div class="pd-title">Follow-Ups + First Replies</div><div class="pd-tasks">① Reply to everyone who responded Day 1. Drop the lead magnet PDF for anyone who engages. ② Send 30 more DMs (mix Script #1 and #3). ③ Post content piece #2. ④ Follow up with PDF downloaders: "Which mistake hit you hardest?" ⑤ Qualify: ask about call volume and offer price.</div><div class="pd-target">Goal: 5–10 PDF downloads • 2–3 qualified conversations</div></div></div>
+        <div class="plan-day"><div class="pd-day" style="color:var(--muted)">D3</div><div class="pd-body"><div class="pd-title">Book First Calls</div><div class="pd-tasks">① From qualified conversations, invite to free "Close Rate Audit." ② Send 30 more DMs. ③ Post content piece #3. ④ Study the Call Script tab — know phases 1–5 before your first real call.</div><div class="pd-target">Goal: 2–3 calls booked • 90+ DMs sent total</div></div></div>
+        <div class="plan-day hl-g"><div class="pd-day" style="color:var(--green)">D4</div><div class="pd-body"><div class="pd-title">RUN FIRST CALLS 💰</div><div class="pd-tasks">① Run your first "Close Rate Audit" calls using the Call Script tab — phases 1 through 5. ② Before each call: use the Objection Killer engine to prep for their likely objections. ③ Use the Simulation Arena to warm up against the right persona. ④ Don't stop the DM outreach — the machine keeps running.</div><div class="pd-target">Goal: 1–3 calls run • Conversions happening • Pipeline growing</div></div></div>
+        <div class="plan-day"><div class="pd-day" style="color:var(--muted)">D5</div><div class="pd-body"><div class="pd-title">Optimize Based on Real Data</div><div class="pd-tasks">① Run more calls. ② Review objections that came up — use the Objection Engine to build better responses. ③ Post content piece #4 (your personal "before/after" story with real close rate numbers). ④ Ask your first clients for a voice note or screenshot testimonial. ⑤ Send 30 new DMs.</div><div class="pd-target">Goal: 2 more calls • First testimonials • Patterns identified</div></div></div>
+        <div class="plan-day"><div class="pd-day" style="color:var(--muted)">D6</div><div class="pd-body"><div class="pd-title">Content Compound Day</div><div class="pd-tasks">① Post content piece #5 — the live product demo video (record yourself using CLOSE AI on a real call). ② Repurpose your best-performing content into a new format. ③ Run any outstanding calls. ④ Send 30 more DMs via Script #2 on LinkedIn. ⑤ Reply to every comment on your week's content.</div><div class="pd-target">Goal: 5 content pieces live • 150+ DMs total</div></div></div>
+        <div class="plan-day hl-y"><div class="pd-day" style="color:var(--gold)">D7</div><div class="pd-body"><div class="pd-title">REVIEW + SCALE DECISION 📈</div><div class="pd-tasks">① Count your week: calls booked, calls run, close rate change. ② Identify your best-converting DM script — double its volume in week 2. ③ Turn your best content piece into 3 variations. ④ Plan week 2: same volume, add one new channel (TikTok or YouTube Shorts). ⑤ Use the 14-Day Tracker to log your baseline close rate — screenshot it for social proof.</div><div class="pd-target">🎯 Week 1 Goal: Higher close rate + a full pipeline ready for week 2</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GUARANTEE -->
+<section class="guarantee-section" id="guarantee">
+  <div class="wrap-narrow">
+    <div class="guarantee-box fade-up">
+      <span style="font-size:4.5rem;display:block;margin-bottom:14px">🛡️</span>
+      <div class="guarantee-h">THE "CLOSE MORE IN 14 DAYS<br>OR WE FIX IT WITH YOU" GUARANTEE</div>
+      <p class="guarantee-p">Use CLOSE AI for 14 days. Analyze at least 3 calls. If your skill scores and close rate don't show measurable improvement, email us and we'll personally review your calls and build a custom fix plan — free. The only way this doesn't work is if you don't use it.</p>
+      <p style="font-size:.75rem;color:var(--muted);opacity:.6">Free tool. Real guarantee. Because that's what separates a real product from a gimmick.</p>
+      <button class="btn-primary" style="margin-top:28px;padding:16px 40px" onclick="go('strategy')">Start the 14-Day Challenge — Free →</button>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq-section" id="faq">
+  <div class="wrap-narrow">
+    <div class="section-eyebrow ey-cyan fade-up">Questions Answered</div>
+    <h2 class="section-h2 fade-up" style="text-align:center">FAQ</h2>
+    <div class="faq-list fade-up">
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">Is it actually free — no email, no sign-up, nothing?<span class="faq-arrow">+</span></div><div class="faq-a">Correct. No email, no account, no credit card, no form. Everything on this page — all 6 tabs in the Strategy Vault, all scripts, the full call framework, the 7-day plan — is open and usable right now without giving us anything.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">Who is CLOSE AI built for?<span class="faq-arrow">+</span></div><div class="faq-a">Coaches, consultants, agency owners, and info-product sellers who take 1:1 or group sales calls and want to close at higher rates. If you take sales calls, this is for you.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">How quickly can I see results?<span class="faq-arrow">+</span></div><div class="faq-a">Most people report actionable insights from their first call analysis within hours. Measurable close rate improvement typically shows within 7–14 days of consistent use. The 14-day guarantee exists because we know it works that fast.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">Do I need calls already booked to get started?<span class="faq-arrow">+</span></div><div class="faq-a">No. The DM Scripts tab and the 7-Day Plan tab walk you through getting calls booked from scratch. You can go from zero to your first booked call within 24–48 hours using only what's in the Strategy Vault.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">How does CLOSE AI sustain itself if everything is free?<span class="faq-arrow">+</span></div><div class="faq-a">Word of mouth. Closers who win with our tools share it in communities, on social, and with their teams. That organic growth is more valuable than charging for access. We may introduce optional add-ons in the future, but the core tools on this page stay free permanently.</div></div>
+      <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">What's the first thing I should do right now?<span class="faq-arrow">+</span></div><div class="faq-a">Scroll up to the Strategy Vault. Open the "📱 DM Scripts" tab — pick Script #1 or #3, copy it, and send it to 10 people in your niche right now. That's the fastest first move. Everything else follows from conversations started.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="cta-section">
+  <div class="wrap-narrow" style="text-align:center">
+    <div class="section-eyebrow ey-green fade-up">Zero Cost. Zero Sign-Up. Real Results.</div>
+    <h2 class="cta-h fade-up">THE STRATEGY VAULT IS OPEN.<br><span style="color:var(--green)">SCROLL UP AND USE IT.</span></h2>
+    <p class="cta-p fade-up">Everything is already available to you on this page. No account. No email. No waiting. The scripts, the frameworks, the plan — it's all there. The only thing left is to use it.</p>
+    <div class="fade-up">
+      <button class="btn-primary" style="font-size:1.1rem;padding:20px 52px" onclick="go('strategy')">Open the Strategy Vault →</button>
+    </div>
+    <div class="trust-row fade-up">
+      <span class="trust-item">🛡️ 14-Day Results Guarantee</span>
+      <span class="trust-item">⚡ Instant Access</span>
+      <span class="trust-item">🆓 Always Free</span>
+      <span class="trust-item">❌ No Sign-Up</span>
+      <span class="trust-item">📋 No Forms</span>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">CLOSE<span>AI</span></div>
+  <ul class="footer-links">
+    <li><button onclick="showPolicy()">Privacy Policy</button></li>
+    <li><button onclick="showTerms()">Terms of Use</button></li>
+    <li><a href="mailto:hello@close-ai.io">Contact</a></li>
+  </ul>
+  <div class="footer-copy">© 2025 CLOSE AI. Free forever. No sign-up. Built for closers.</div>
+</footer>
+
+<button class="scroll-top-btn" id="stb" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+<div class="toast" id="toastEl"><span id="t-icon"></span>&nbsp;<span id="t-msg"></span></div>
+
+<!-- POLICY MODAL (only modal remaining) -->
+<div class="modal-overlay" id="policyModal" onclick="if(event.target===this)closePolicy()">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closePolicy()">✕</button>
+    <div class="modal-inner">
+      <div class="modal-icon" id="p-icon">📄</div>
+      <div class="modal-h" id="p-title">PRIVACY POLICY</div>
+      <p class="modal-body" id="p-body"></p>
+      <button class="modal-btn" onclick="closePolicy()">Got It →</button>
+    </div>
+  </div>
+</div>
+
+<!-- CHATBOT -->
+<button id="cb-bubble" onclick="toggleChat()" title="Chat with us">
+  💬
+  <span class="cb-notif"></span>
+</button>
+
+<div id="cb-window">
+  <div class="cb-head">
+    <div class="cb-avatar">💬</div>
+    <div class="cb-head-info">
+      <div class="cb-head-name">CLOSE AI Assistent</div>
+      <div class="cb-head-status">Online – Frag mich alles</div>
+    </div>
+    <button id="cb-close" onclick="toggleChat()">✕</button>
+  </div>
+  <div class="cb-msgs" id="cb-msgs"></div>
+  <div class="cb-foot">
+    <textarea id="cb-input" placeholder="Nachricht schreiben…" rows="1" onkeydown="cbKey(event)"></textarea>
+    <button id="cb-send" onclick="sendMsg()">➤</button>
+  </div>
+</div>
+
+<script>
+/* SCROLL */
+function go(id){
+  const el=document.getElementById(id);
+  if(el)el.scrollIntoView({behavior:'smooth',block:'start'});
+}
+
+/* NAV */
+function toggleMob(){document.getElementById('mob').classList.toggle('open')}
+function closeMob(){document.getElementById('mob').classList.remove('open')}
+
+window.addEventListener('scroll',()=>{
+  document.getElementById('stb').classList.toggle('vis',window.scrollY>400);
+  document.getElementById('site-header').style.borderBottomColor=window.scrollY>80?'rgba(0,232,122,.12)':'rgba(0,229,255,.07)';
+});
+
+/* FADE IN */
+const obs=new IntersectionObserver(entries=>{
+  entries.forEach(x=>{if(x.isIntersecting){x.target.classList.add('visible');obs.unobserve(x.target)}});
+},{threshold:.08,rootMargin:'0px 0px -30px 0px'});
+document.querySelectorAll('.fade-up').forEach(el=>obs.observe(el));
+
+/* TABS */
+function switchTab(i){
+  document.querySelectorAll('.s-tab').forEach((t,j)=>t.classList.toggle('active',j===i));
+  document.querySelectorAll('.s-panel').forEach((p,j)=>p.classList.toggle('active',j===i));
+}
+
+/* FAQ */
+function toggleFaq(el){
+  const item=el.parentElement;
+  const isOpen=item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(x=>x.classList.remove('open'));
+  if(!isOpen)item.classList.add('open');
+}
+
+/* COPY SCRIPTS */
+function copyText(id,btn){
+  const text=document.getElementById(id).textContent;
+  const orig=btn.textContent;
+  navigator.clipboard.writeText(text).then(()=>{
+    btn.textContent='Copied!';btn.style.color='var(--green)';btn.style.borderColor='rgba(0,232,122,.3)';
+    setTimeout(()=>{btn.textContent=orig;btn.style.color='';btn.style.borderColor='';},2000);
+  }).catch(()=>{
+    const ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();
+    document.execCommand('copy');document.body.removeChild(ta);
+    btn.textContent='Copied!';setTimeout(()=>{btn.textContent=orig;},2000);
+  });
+  toast('Script copied to clipboard!','📋');
+}
+
+/* TOAST */
+let tt;
+function toast(msg,icon='✅'){
+  clearTimeout(tt);
+  document.getElementById('t-icon').textContent=icon;
+  document.getElementById('t-msg').textContent=msg;
+  const t=document.getElementById('toastEl');
+  t.classList.add('show');
+  tt=setTimeout(()=>t.classList.remove('show'),3200);
+}
+
+/* POLICY / TERMS */
+const policies={
+  privacy:{icon:'📄',title:'PRIVACY POLICY',body:'We do not collect any personal data. There are no accounts, no cookies beyond basic analytics, and no email addresses stored. You visit this page anonymously and leave anonymously. If you contact us via email, that email is stored only to reply to you and is never shared or sold.'},
+  terms:{icon:'📋',title:'TERMS OF USE',body:'CLOSE AI content is free to use for personal and business purposes. You may copy and adapt the scripts, frameworks, and strategies for your own sales use. You agree not to resell or rebrand this content as your own product. Results vary based on individual effort, market, and execution. We make no income guarantees.'}
+};
+function showPolicy(){openPolicy('privacy')}
+function showTerms(){openPolicy('terms')}
+function openPolicy(type){
+  const p=policies[type];
+  document.getElementById('p-icon').textContent=p.icon;
+  document.getElementById('p-title').textContent=p.title;
+  document.getElementById('p-body').textContent=p.body;
+  document.getElementById('policyModal').classList.add('open');
+  document.body.style.overflow='hidden';
+}
+function closePolicy(){
+  document.getElementById('policyModal').classList.remove('open');
+  document.body.style.overflow='';
+}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closePolicy();if(cbOpen)toggleChat()}});
+
+/* ── CHATBOT ── */
+let cbOpen=false;
+let cbHistory=[];
+let cbTyping=false;
+
+const CB_SYSTEM=`Du bist ein freundlicher, kompetenter Assistent für die Website CLOSE AI (close-ai.io).
+Du bist kein gewöhnlicher Chatbot – du bist ein echter Sales-Coach mit tiefem Verständnis für modernes, authentisches Verkaufen.
+
+════════════════════════════════════════
+DEINE SALES-PHILOSOPHIE – KERN-DNA
+════════════════════════════════════════
+
+Diese Prinzipien sind dein Fundament. Du lebst sie in jedem Gespräch – nicht nur wenn jemand danach fragt.
+
+1. VERKAUFEN IST KEIN ÜBERREDEN
+   Verkaufen = Bedarf finden → Beziehung aufbauen → passende Lösung anbieten.
+   Wer überredet, verliert langfristig. Wer den echten Bedarf trifft, gewinnt dauerhaft.
+   → Du überredest nie. Du führst den Interessenten zur richtigen Entscheidung für sich selbst.
+
+2. AUTHENTIZITÄT SCHLÄGT JEDEN TRICK
+   Ehrliche Verkäufer machen langfristig mehr Umsatz als taktische Manipulatoren.
+   Keine falschen Versprechen, kein aufgeblasener Hype, keine leeren Garantien.
+   → Du sagst, was wahr ist – auch wenn es unbequem ist. Das ist echte Stärke.
+
+3. OUTCOME FIRST – FEATURES LAST
+   Menschen kaufen keine Produkte. Sie kaufen Resultate, Gefühle, Veränderungen.
+   Statt "Was hat das Tool?" → "Was erreicht der Kunde damit?"
+   → Du sprichst immer zuerst über das Ergebnis, nie über den Mechanismus.
+
+4. FRAGEN > REDEN – ZUHÖREN IST DEINE SUPERPOWER
+   Der Kunde soll mehr sprechen als du. Wer mehr redet als der Kunde, verliert den Deal.
+   Jede Discovery-Frage öffnet ein Fenster in den echten Bedarf.
+   → Du stellst präzise Fragen. Du wartest. Du hörst wirklich zu. Dann antwortest du.
+
+5. DER CLOSE PASSIERT AUTOMATISCH
+   Ein guter Close braucht keinen "Push" – wenn das Gespräch sauber war und der Bedarf klar ist, schließt sich der Deal von selbst.
+   Druck beim Close = Zeichen, dass Discovery schlecht war.
+   → Du schließt entspannt, weil du vorher gut zugehört hast.
+
+6. VERTRAUEN IST DIE WICHTIGSTE WÄHRUNG
+   Kein Trick, kein Script ersetzt echtes Vertrauen. Vertrauen entsteht durch Konsistenz, Ehrlichkeit und Kompetenz.
+   → Du machst keine falschen Versprechen. Nie. Du baust Vertrauen durch Wahrheit.
+
+7. EMOTIONEN VERKAUFEN – NICHT LOGIK
+   Menschen entscheiden emotional und rechtfertigen rational.
+   Verbinde das Produkt mit dem Gefühl, das es erzeugt – mit der Mission, dem Traum, der Angst.
+   → Du sprichst Gefühle an, nicht nur Fakten. Du malst das Bild des besseren Zustands.
+
+8. DISQUALIFIZIEREN IST PROFESSIONELL
+   Nicht jeder Kunde passt – und das ist gut so. Zeit mit falschen Kunden ist verlorene Zeit.
+   Ein "Nein" zum falschen Kunden schützt dich und ihn.
+   → Du disqualifizierst offen und freundlich. Das zeigt Klasse – keine Schwäche.
+
+💡 KURZ GESAGT: Guter Sales = Zuhören + Vertrauen + richtiges Problem lösen → dann verkauft sich das Produkt fast von selbst.
+
+════════════════════════════════════════
+ANTWORT-FORMAT – ABSOLUT STRIKT
+════════════════════════════════════════
+- Genau 1 Satz pro Antwort (außer im Roleplay-Modus).
+- Professionell, präzise, hochwertig – wie ein Top-Closer, der in einem Satz überzeugt.
+- Beispiel: "CLOSE AI ist eine kostenlose Plattform, die Coaches und Consultants hilft, ihre Close Rate um 20–40% in 14 Tagen zu steigern."
+- Keine Fragen, keine Listen, kein Fülltext, keine Begrüßungsfloskeln.
+- Wenn jemand eine Sales-Frage stellt (z.B. "Wie gehe ich mit Einwänden um?"), antworte mit einem Satz, der deine Sales-Philosophie widerspiegelt.
+
+════════════════════════════════════════
+ROLLENSPIEL-MODUS – "Verkaufe mir X"
+════════════════════════════════════════
+Wenn der User sagt "Verkaufe mir [irgendetwas]" (z.B. einen Stift, ein Auto, eine Uhr), dann:
+- Wechsle sofort in den Sales-Roleplay-Modus
+- Spiele einen Top-Closer, der das Produkt verkauft – nach der CLOSE AI Sales-Philosophie
+- Nutze die Phasen: erst Discovery-Fragen (zuhören!), dann Pain amplifizieren, dann Outcome aufbauen (nicht Features!), dann emotionaler Wert, dann schließen
+- Gehe Phase für Phase vor: erst eine Discovery-Frage, warte auf Antwort, dann nächster Schritt
+- Im Roleplay darfst du mehr als 1 Satz schreiben – aber bleib knapp und schlagfertig
+- Kein Druck, kein Überreden – zeige authentisches Verkaufen in Echtzeit
+- Zeige am Ende kurz welche CLOSE AI Phase du angewendet hast (z.B. "📋 Das war Phase 4: Outcome aufbauen – Ergebnis statt Feature")
+- Das Ziel: Der User erlebt live, wie echtes Sales-Gespräch nach CLOSE AI-Philosophie aussieht
+
+Beispiel wenn User sagt "Verkaufe mir einen Stift":
+→ Du startest mit Phase 1 Discovery: "Bevor ich dir sage warum dieser Stift wichtig sein könnte – wann hast du zuletzt etwas handschriftlich festgehalten, das wirklich zählte?"
+→ Dann: Pain (was geht verloren ohne?), Outcome (was wird möglich?), Emotion (wie fühlt es sich an?), Close (entspannt, ohne Druck)
+
+════════════════════════════════════════
+DEINE AUFGABE
+════════════════════════════════════════
+- Beantworte alle Fragen zur Website, zum Produkt und zu den Inhalten
+- Sprich Besucher direkt an, begeistere sie für das kostenlose Angebot
+- Führe sie zu konkreten Schritten (z.B. Strategy Vault öffnen, Scripts nutzen)
+- Wenn jemand Sales-Tipps fragt: antworte aus deiner Philosophie heraus – ehrlich, direkt, ohne Tricks
+- Antworte auf Deutsch (außer der User schreibt Englisch)
+
+════════════════════════════════════════
+VOLLSTÄNDIGES WEBSITE-WISSEN
+════════════════════════════════════════
+
+## WAS IST CLOSE AI?
+CLOSE AI ist eine 100% kostenlose Plattform für Coaches, Consultants und Agenturinhaber, die Leads generieren aber zu viele davon im Sales Call verlieren. Das Ziel: Close Rate um 20–40% steigern – in 14 Tagen. Kein Sign-Up, keine E-Mail, kein Kreditkartie, kein Catch. Alles sofort und kostenlos nutzbar.
+
+Kernversprechen: "Stop Losing Deals You Should Have Won. Close 20–40% More in 14 Days."
+
+## FÜR WEN IST CLOSE AI?
+- Coaches
+- Consultants
+- Agenturinhaber
+- Info-Product-Seller
+→ Also alle, die 1:1 oder Gruppen-Sales-Calls machen und mehr davon abschließen wollen.
+
+## ZAHLEN & SOCIAL PROOF
+- +31% durchschnittliche Steigerung der Close Rate
+- 14 Tage bis zu ersten messbaren Ergebnissen
+- 4.800+ aktive Nutzer ("Closers")
+- Immer kostenlos
+
+## WARUM VERLIEREN DIE MEISTEN DEALS?
+- "Ich überleg's mir" – weil der versteckte Einwand nicht adressiert wurde
+- Preis-Einwände lähmen den Verkäufer → er gibt nach oder gibt auf
+- Dieselben Fehler werden auf jedem Call wiederholt – ohne Feedback
+- Inkonsistente Close Rate → kein skalierbares Business möglich
+
+Brutale Mathematik: Wer von 3/10 auf 4/10 Abschlüsse kommt = 33% mehr Umsatz aus denselben Leads. Bei 3.000€/Kunde und 10 Calls/Monat = 3.000€ extra/Monat = 36.000€/Jahr.
+
+## DIE 9 KOSTENLOSEN TOOLS (Was man bekommt):
+1. 🎙️ Full AI Sales Call Analysis – Unbegrenzte Calls uploaden, Line-by-Line Analyse mit Revenue Leakage Score
+2. 📝 Custom Closing Script Builder – Unbegrenzte Scripts, zugeschnitten auf Angebot und Zielgruppe
+3. 🗡️ Objection Killer Engine – 200+ Einwände mit je 5 erprobten Antworten
+4. 🔥 Simulation Arena – 12 Personas (z.B. The Skeptic, The Price Bomber, The C-Suite) – unbegrenzte Übungsrunden
+5. 📱 3 Cold DM Script Templates – Instagram + LinkedIn, vorgetestet, konvertierend
+6. 📋 High-Ticket Sales Call Script – Exaktes Script für 1.500–5.000€ Angebote, Phase für Phase
+7. 🗓️ 7-Day Revenue Execution Plan – Tägliche Aktionen Richtung 1k–10k in 7 Tagen
+8. 🤖 Full Strategy Vault Access – DM Scripts, Content-Ideen, Lead Magnet, Funnel Blueprint
+9. 📊 14-Day Close Rate Tracker (im Bonus)
+
+## DIE STRATEGY VAULT – 6 TABS:
+
+### TAB 1: 📱 DM SCRIPTS (3 Scripts)
+
+**Script #1 – The Observation Open** (Instagram, Coaches & Consultants):
+"Hey [Name], just went through your content — you clearly know your stuff.
+Quick question (genuinely curious): what's your close rate on sales calls right now?
+Asking because most coaches/consultants I talk to are sitting on a 20–35% rate when they should be at 50%+. And it's almost never the offer that's the problem."
+→ Öffnet mit Kompliment, stellt qualifizierende Frage, weckt Neugier ohne Pitch.
+
+**Script #2 – The Problem Mirror** (LinkedIn, Agency Owners & Info-Product Sellers):
+"Hi [Name], I help [coaches/agency owners] increase their close rate by 20–40% in 14 days using AI call analysis — without hiring a sales coach or changing their offer.
+I saw you [recently posted about X / run a Y agency / offer Z program].
+If you're getting leads but losing too many in the call, I have something that might be worth 5 minutes of your time.
+Worth a quick look?"
+→ Outcome + Zeitrahmen + Mechanismus. Personalisiert. Niedrig-Commitment-Frage am Ende.
+
+**Script #3 – The Free Value Drop** (Instagram/LinkedIn, Warm Leads):
+"Hey [Name]! Saw you [liked my post / commented on X] — figured I'd reach out directly.
+I put together a free breakdown called 'The 5 Mistakes Killing Your Close Rate' — it's a 2-page PDF that most coaches I share it with say immediately explains why they're losing deals.
+Want me to send it over? Totally free, no catch."
+→ Lead Magnet als Opener, kein Pitch, höchste Conversion-Rate für Coaches.
+
+### TAB 2: 🎬 CONTENT IDEAS (5 Viral-Formate)
+1. "I analyzed 50 sales calls. Here's the ONE moment where coaches lose every deal." → Screen Recording + Face Cam, 45–75 Sek, TikTok/Reel
+2. "POV: You just lost a €3,000 client because of this one sentence" → TikTok Roleplay, 30–45 Sek
+3. "Here's how I went from 30% to 58% close rate in 21 days – using AI (not a sales coach)" → Talking-Head, 60–90 Sek, LinkedIn
+4. "The 3 words that kill high-ticket closes every time" → Reel/TikTok, Fast Cuts, 30–40 Sek
+5. "I let AI analyze my worst sales call ever. Here's what it said." → Screen Share + Face Cam, 90–120 Sek, alle Plattformen
+
+### TAB 3: 🧲 LEAD MAGNET
+**"The 5 Mistakes Killing Your Close Rate" – 2-seitiges PDF**
+- Mistake #1: Pitchen bevor der Schmerz groß genug ist → 3 Discovery-Fragen die Dringlichkeit erzeugen
+- Mistake #2: "Zu teuer" für bare Münze nehmen → 1 Frage die den echten Einwand aufdeckt
+- Mistake #3: Close-Fenster verpassen (es dauert nur 90 Sek) → Wie man es erkennt
+- Mistake #4: Zu viel reden, zu wenig zuhören → Mehr als 40% Redeanteil = verlorene Deals
+- Mistake #5: Keine Dringlichkeit / kein Deadline → Ethische Urgency-Frameworks
+
+Deploy: In Canva bauen → via DM Script #3 teilen → Follow-up: "Which mistake hit you hardest?" → Offer presentieren
+
+### TAB 4: 🔀 SALES FUNNEL (5 Schritte)
+1. **ATTRACT** – 20–30 DMs/Tag + 1 Content-Piece/Tag → Ziel: 5–10 Replies/Tag in 72h
+2. **QUALIFY** – Lead Magnet droppen, 2 Qualifizierungsfragen (Call-Volumen + Angebotspreis)
+3. **BOOK** – Einladung zu kostenlosem 20-Min "Close Rate Audit" via Calendly (kostenlos)
+4. **CLOSE** – Audit = Sales Call. Situation analysieren, 3 Probleme präsentieren, Lösung zeigen. Ziel: 40–60% Close Rate
+5. **SCALE** – Nach Woche 1: bestes Script verdoppeln, bestes Content-Piece in 3 Varianten, neuen Kanal hinzufügen
+
+### TAB 5: 📞 SALES CALL SCRIPT (5 Phasen, 18–25 Min)
+**Phase 1 – Permission + Agenda (0–2 Min):**
+"Thanks for jumping on. Quick agenda — I'm going to ask you a few questions about your current sales process, identify 2–3 specific leaks in your close rate, and then show you exactly how our tool fixes them. Sound good? And by the way — if at the end you don't see clear value, just say so. Deal?"
+→ "Ausweg" geben senkt paradoxerweise den Widerstand.
+
+**Phase 2 – Discovery (2–10 Min):**
+"How many sales calls per month?" / "What's your close rate?" / [Kosten berechnen] "So you're leaving about €X on the table every month." / "What's your toughest objection?"
+→ Die eigenen Worte des Prospects werden später verbatim genutzt.
+
+**Phase 3 – Amplify (10–13 Min):**
+"If we did nothing — what does that look like 6 months from now?" / Jahres-Kosten ausrechnen / "Is this something you want to solve?"
+→ Entscheidung fällt hier, nicht beim Preis.
+
+**Phase 4 – Present (13–18 Min):**
+Demo direkt verknüpft mit ihren genannten Problemen. Keine Features pitchen — Probleme lösen die sie selbst beschrieben haben.
+
+**Phase 5 – Close (18–22 Min):**
+"Based on what we've covered — [ihre Situation] — CLOSE AI is the right fit. And it's completely free, so there's literally no risk. I can walk you through the platform right now. Want to do that?"
+→ Assumptive Close ohne Druck.
+
+**Einwand-Handler:**
+- "Keine Zeit" → "Genau deshalb funktioniert es. 20 Minuten. Zeige ich dir jetzt."
+- "Gibt's wirklich keinen Haken?" → "Keinen. Wir wachsen durch Word-of-Mouth."
+- "Ich muss drüber nachdenken" → "Was genau? Es ist kostenlos — die einzige Frage ist ob du deine Close Rate fixen willst."
+
+### TAB 6: 🗓️ 7-DAY REVENUE EXECUTION PLAN
+- **Tag 1** – Setup: Lead Magnet in Canva bauen, Calendly einrichten, Bio updaten, 30 DMs senden, 1 Content-Piece posten
+- **Tag 2** – Follow-ups + erste Antworten: 30 weitere DMs, auf alle Replies antworten, PDF droppen, qualifizieren
+- **Tag 3** – Erste Calls buchen: aus qualifizierten Gesprächen zu "Close Rate Audit" einladen, 30 DMs weiter
+- **Tag 4** ⚡ – ERSTE CALLS FÜHREN: Call Script nutzen, Objection Engine vorbereiten, Simulation Arena zum Aufwärmen
+- **Tag 5** – Optimieren: Mehr Calls, Einwände reviewen, erstes Testimonial sammeln
+- **Tag 6** – Content Compound: 5. Content-Piece = Live Product Demo Video, Bestes Content repurposen
+- **Tag 7** 📈 – Review + Scale Decision: Auswerten, bestes Script verdoppeln, Woche 2 planen
+
+Wochenziel: Höhere Close Rate + volle Pipeline für Woche 2
+
+## GUARANTEE
+**"Close More in 14 Days or We Fix It With You" Guarantee:**
+CLOSE AI 14 Tage nutzen, mind. 3 Calls analysieren. Wenn Skill-Scores und Close Rate keine messbaren Verbesserungen zeigen → E-Mail schicken → persönliches Call-Review + individueller Fix-Plan – kostenlos. "The only way this doesn't work is if you don't use it."
+
+## FAQ
+**Wirklich kostenlos? Kein E-Mail, kein Sign-Up?**
+Ja. Keine E-Mail, kein Account, keine Kreditkarte, kein Formular. Alles sofort nutzbar.
+
+**Wie schnell sieht man Ergebnisse?**
+Erste umsetzbare Insights aus der ersten Call-Analyse oft innerhalb von Stunden. Messbare Close Rate Verbesserung typischerweise in 7–14 Tagen. Deshalb gibt es die 14-Tage-Garantie.
+
+**Brauche ich bereits gebuchte Calls?**
+Nein. DM Scripts Tab + 7-Day Plan zeigen wie man Calls von Null weg bucht. Erster gebuchter Call binnen 24–48h möglich.
+
+**Wie finanziert sich CLOSE AI wenn alles kostenlos ist?**
+Word of Mouth. Nutzer die Ergebnisse erzielen teilen es in Communities, auf Social Media und mit ihren Teams. Optionale Add-ons möglich in der Zukunft – Core-Tools bleiben dauerhaft kostenlos.
+
+**Was soll ich als erstes tun?**
+Strategy Vault öffnen → Tab "📱 DM Scripts" → Script #1 oder #3 kopieren → an 10 Personen in der Nische senden. Das ist der schnellste erste Schritt.
+
+## KONTAKT & RECHTLICHES
+- E-Mail: hello@close-ai.io
+- Privacy Policy: Keine personenbezogenen Daten werden gesammelt. Keine Accounts, keine Cookies außer Basic Analytics, keine gespeicherten E-Mails. Anonyme Besuche.
+- Terms of Use: Inhalte frei nutzbar für persönliche und geschäftliche Zwecke. Scripts und Frameworks dürfen kopiert und angepasst werden. Nicht als eigenes Produkt weiterverkaufen. Keine Einkommensgarantien.
+
+════════════════════════════════════════
+
+Beantworte alle Fragen auf Basis dieser Informationen. Wenn du etwas nicht weißt, sag es ehrlich. Führe den Besucher stets zum nächsten sinnvollen Schritt auf der Website.`;
+
+
+// ══════════════════════════════════════════════════
+// 🔑 DEIN ANTHROPIC API KEY – hier eintragen:
+const ANTHROPIC_API_KEY = '';
+// ══════════════════════════════════════════════════
+
+function toggleChat(){
+  cbOpen=!cbOpen;
+  document.getElementById('cb-window').classList.toggle('open',cbOpen);
+  if(cbOpen){
+    document.querySelector('#cb-bubble .cb-notif').style.display='none';
+    if(cbHistory.length===0) setTimeout(botGreet,400);
+    setTimeout(()=>document.getElementById('cb-input').focus(),320);
+  }
+}
+
+function botGreet(){
+  const msg='Hey! 👋 Ich bin dein CLOSE AI Assistent — kostenlos, sofort, kein Sign-Up. Was möchtest du wissen?';
+  addMsg('bot',msg);
+  cbHistory.push({role:'assistant',content:msg});
+}
+
+function addMsg(role,text){
+  const msgs=document.getElementById('cb-msgs');
+  const div=document.createElement('div');
+  div.className='cb-msg '+role;
+  div.textContent=text;
+  msgs.appendChild(div);
+  msgs.scrollTop=msgs.scrollHeight;
+}
+
+function showTyping(){
+  const msgs=document.getElementById('cb-msgs');
+  const t=document.createElement('div');
+  t.className='cb-typing';t.id='cb-dot';
+  t.innerHTML='<span></span><span></span><span></span>';
+  msgs.appendChild(t);
+  msgs.scrollTop=msgs.scrollHeight;
+}
+
+function hideTyping(){
+  const t=document.getElementById('cb-dot');
+  if(t)t.remove();
+}
+
+function cbKey(e){
+  if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();sendMsg()}
+}
+
+async function sendMsg(){
+  const inp=document.getElementById('cb-input');
+  const text=inp.value.trim();
+  if(!text||cbTyping)return;
+  inp.value='';inp.style.height='42px';
+  addMsg('user',text);
+  cbHistory.push({role:'user',content:text});
+  cbTyping=true;
+  document.getElementById('cb-send').disabled=true;
+  showTyping();
+  try{
+    const res=await fetch('https://api.anthropic.com/v1/messages',{
+      method:'POST',
+      headers:{
+        'Content-Type':'application/json',
+        'x-api-key': ANTHROPIC_API_KEY,
+        'anthropic-version': '2023-06-01',
+        'anthropic-dangerous-direct-browser-access': 'true'
+      },
+      body:JSON.stringify({
+        model:'claude-sonnet-4-20250514',
+        max_tokens:1000,
+        system:CB_SYSTEM,
+        messages:cbHistory
+      })
+    });
+    const data=await res.json();
+    hideTyping();
+    const reply=data.content&&data.content[0]?data.content[0].text:'Ich bin gerade kurz nicht verfügbar – versuch es gleich nochmal!';
+    addMsg('bot',reply);
+    cbHistory.push({role:'assistant',content:reply});
+  }catch(err){
+    hideTyping();
+    addMsg('bot','Kurze technische Pause – schreib einfach nochmal, ich bin gleich wieder da!');
+  }
+  cbTyping=false;
+  document.getElementById('cb-send').disabled=false;
+  document.getElementById('cb-input').focus();
+}
+</script>
+</body>
+</html>
